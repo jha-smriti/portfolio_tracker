@@ -1,7 +1,7 @@
 
 # 📈 InvestTrackr – Portfolio Tracker Dashboard
 
-
+![Dashboard Screenshot](./stock.png)
 
 **InvestTrackr** is a full-stack stock portfolio management application that allows users to track their investments in real time. It provides features such as current stock prices, profit/loss calculations, visual charts, and CRUD operations for stocks.
 
@@ -30,7 +30,7 @@
 
 > Below is a sample dashboard showing total investments, current value, profit/loss summary, and a holdings table:
 
-
+![Dashboard Screenshot](./stock.png)
 
 ---
 
@@ -158,4 +158,6 @@ This project is open-source and free to use under the MIT License.
 ## 🙋‍♀️ Author
 
 **SMRITI JHA** – Developer of InvestTrackr  
-_B.Tech IT @ KIIT BHUBANESHWAR | Passionate about full-stack and finance-tech apps_
+_B.Tech  @ KIIT BHUBANESHWAR | Passionate about full-stack and finance-tech apps_
+
+---
