@@ -32,6 +32,8 @@
 
 ![Dashboard Screenshot](./stock.png)
 
+(Here we have used a user named janhavi to login and to ensure it is working properly)
+
 ---
 
 ## 🧪 Getting Started
